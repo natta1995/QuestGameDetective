@@ -13,7 +13,7 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
         {
             Id = CaseId,
 
-            Priority = CasePriority.High,
+            Level = "Svår",
 
             Title = "Familjemiddagsmordet på Ravenshire Manor",
 
@@ -27,33 +27,33 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
             VictimJob = "Överklassdam",
 
             VictimLifeSituation =
-                "Yngsta dottern i familjen Ashbourne. Levde ett skyddat liv på Ravenshire Manor men planerade i hemlighet att lämna familjens herrgård.",
+                "Yngsta dottern i familjen Ashbourne. Levde ett skyddat liv på Ravenshire Manor",
 
-            VictimImg = "youngsistervictim.png",
+            VictimImg = "FamilyDinnerMurder-VictimImg.png",
 
             Place =
-                "Ravenshire Manor, strax utanför London.",
+                "Offrets familjebostad - Ravenshire Manor.",
 
             CauseOfDeath =
-                "Akut arsenikförgiftning.",
+                "Akut arsenikförgiftning, stor dos som lätt till omedelbar död.",
 
             Weapon =
-                "Arsenik blandat i offrets vinglas.",
+                "Arsenik, rester av giftet återfinns i vinglaset.",
 
-            CrimeSceneImg = "familydinnercrime.png",
+            CrimeSceneImg = "FamilyDinnerMurder-CrimeScenImg.png",
 
             CrimeSceneImgText =
                 "Brottsplatsfotografi – Middagsbordet efter dödsfallet",
 
-            ClueImg = "tablebedroom.png",
+            ClueImg = "FamilyDinnerMurder-FirstClueImg.png",
 
             ClueImgText =
                 "Fotografi från Charlottes sovrum",
 
-            SecondClueImg = "charlottediary.png",
+            SecondClueImg = "FamilyDinnerMurder-SecondClueImg.png",
 
             SecondClueImgText =
-                "Dagboks hittad under offrets säng",
+                "Kravbrev hittat i brodern Jonathan Ashbournes tillhörigheter ",
 
             CrimeSceneDescription =
                 "Den traditionella söndagsmiddagen hölls i den stora matsalen på Ravenshire Manor.\n" +
@@ -73,28 +73,24 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
             "Under större delen av sitt liv hade Helena levt i skuggan av sin yngre syster, som ständigt behandlades som familjens favorit.\n" +
 
-            "När Charlotte dessutom planerade att lämna Ravenshire Manor tillsammans med Thomas Fairford växte Helenas bitterhet till hat.\n" +
+            "När Charlotte dessutom planerade att lämna Ravenshire Manor med Helenas fästman, stod hon inte ut längre.\n" +
 
-            "Helena hade sedan flera veckor tillbaka införskaffat arsenik som hon gömde i ett dolt fack i sin ring.\n" +
+            "Det visade sig att Helena tillförskaffat sig Arsenik nere i staden några veckor tidigare.\n" +
 
-            "Under middagen lämnade hon bordet under förevändning att hämta mer vin och passade då på att hälla giftet i Charlottes glas.\n" +
-
-            "Charlotte drack först av vinet när huvudrätten serverades.\n" +
-
-            "I Charlottes sovrum återfanns en halvpackad resväska, privata brev samt dagboksanteckningar som tydligt visade att hon planerade att rymma följande morgon.\n" +
+            "Pulvret gömdes i hennes ring och kunde enkelt släppas ner i systerns glas utan att någon märkte de när hon gick förbi.\n" +
 
             "Under det avslutande förhöret bröt Helena slutligen samman och erkände mordet.",
 
                     SolutionClues =
-            "• Endast Charlottes vinglas innehöll spår av arsenik.\n" +
+            "• Ett fotografi på Charlottes sovrum sängbord föreställer en mörkhårig man, men hennes fästman var tydligt rödhårig\n" +
 
-            "• Helena Ashbourne lämnade bordet ensam under middagen under förevändning att hämta mer vin.\n" +
+            "• På samma bild framstår en resväska, offret hade tänkt rymma med sin systers fästman\n" +
 
-            "• På fotografiet från Charlottes sovrum syns en halvpackad resväska samt ett porträtt av Thomas Fairford.\n" +
+            "• Den ända som gick upp under middagen var Helena.\n" +
 
-            "• Dagboksanteckningar återfunna i offrets rum visar att Charlotte planerade att bryta sin förlovning och rymma följande morgon.\n" +
+            "• På Förhörsfotot syns Helena med en större berlockring, där giftet försvarats.\n" +
 
-            "• På Helenas ring upptäcktes senare ett dolt fack innehållande rester av arsenik.",
+            "• Brodern hade mycket riktigt skulder, men inget som löstet av sin systers död.",
 
             KillerIndex = 1
         };
@@ -110,13 +106,13 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
                 Job = "Arvtagare",
                 LifeSituation =
                     "Spelberoende och svårt skuldsatt efter flera misslyckade investeringar.",
-                Role = "Brodern",
-                SuspectImg = "dinnerbrother.png",
+                Role = "Offrets äldre broder",
+                SuspectImg = "FamilyDinnerMurder-SuspectOneImg.png",
 
                 Statement =
-                    "Förhörsrapport:\n" +
+                
 
-                    "\"Charlotte och jag stod aldrig varandra särskilt nära.\n" +
+                    "Charlotte och jag stod aldrig varandra särskilt nära.\n" +
 
                     "Hon var yngst och kom undan med precis allting.\n" +
 
@@ -130,10 +126,10 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                     "Jag reste mig aldrig från bordet under middagen och jag rörde aldrig hennes glas.\n" +
 
-                    "Och ja, jag spelar ibland. Men spelare och mördare är inte samma sak, konstapeln.\"",
+                    "Och ja, jag spelar ibland. Men spelare och mördare är inte samma sak, konstapeln.",
 
                 InInvestigatorsNotes =
-                    "Jonathan uppträder arrogant men verkar samtidigt genuint skakad över systerns död."
+                    "Jonathan uppträder arrogant men skakad."
             },
 
             new Suspect
@@ -145,28 +141,26 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
                 Job = "Överklassdam",
                 LifeSituation =
                     "Bor fortfarande kvar på familjens herrgård och lever under sin fars strikta kontroll.",
-                Role = "Mellersta systern",
-                SuspectImg = "sister1.png",
+                Role = "Offrets äldre syster",
+                SuspectImg = "FamilyDinnerMurder-SuspectTwoImg.png",
 
                 Statement =
-                    "Förhörsrapport:\n" +
 
-                    "\"Charlotte hade ett märkligt sätt att få hela världen att kretsa kring henne.\n" +
 
-                    "Mor och far såg henne nästan som någon sorts liten ängel.\n" +
+                    "Charlotte hade ett märkligt sätt att få hela världen att kretsa kring henne.\n" +
 
-                    "Det är nästan skrattretande när man tänker på det.\n" +
+                    "Vi hade våra meningsskiljaktigheter men det fanns ingen anledning för mig att önska henne död.\n" +
 
-                    "Men trots våra meningsskiljaktigheter var hon fortfarande min syster.\n" +
+                    "Vi är båda trolovade och det var bara en tidsfråga innan vi båda gifte oss och flyttade ut.\n" +
 
                     "Ja, jag gick bort mot serveringsbordet under middagen men endast för att hämta mer vin.\n" +
 
-                    "När jag kom tillbaka började far hosta igen och sedan… sedan föll Charlotte ihop.\n" +
+                    "Jag gick förbi Charlotte men jag gick förbi halva bordet. Det är så fruktansvärt alltsammans.\n" +
 
-                    "Allting gick så fruktansvärt fort.\"",
+                    "Allting gick så fort. Jag drog inte jämt med henne men hon var ändå min syster.",
 
                 InInvestigatorsNotes =
-                    "Helena framstår som känslomässigt instabil men försöker hela tiden behålla kontrollen över sig själv."
+                    "Helena framstår som nedstämd och ledsen. Hon torkar några tårar och snurrar nervöst på sina ringar."
             },
 
             new Suspect
@@ -178,13 +172,13 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
                 Job = "Banktjänsteman",
                 LifeSituation =
                     "Förlovad med Charlotte Ashbourne men relationen beskrivs som turbulent av flera familjemedlemmar.",
-                Role = "Fästmannen",
-                SuspectImg = "tablefiance.png",
+                Role = "Offrets Fästmannen",
+                SuspectImg = "FamilyDinnerMurder-SuspectThreeImg.png",
 
                 Statement =
-                    "Förhörsrapport:\n" +
+                    
 
-                    "\"Charlotte och jag planerade att gifta oss innan årets slut.\n" +
+                    "Charlotte och jag planerade att gifta oss innan årets slut.\n" +
 
                     "Åtminstone var det planen.\n" +
 
@@ -196,10 +190,10 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                     "Jag vet bara att hon plötsligt började hosta och sedan… sedan var hon borta.\n" +
 
-                    "Jag skulle aldrig kunna skada Charlotte. Aldrig.\"",
+                    "Jag skulle aldrig kunna skada Charlotte. Aldrig. Jag har älskat henne så länge jag kan minnas.",
 
                 InInvestigatorsNotes =
-                    "Thomas verkar uppriktigt förtvivlad men flera familjemedlemmar beskriver relationen som betydligt mindre lycklig än han själv påstår."
+                    "Thomas verkar uppriktigt förtvuivvlad, men förklarar hans relation med offret i mycket ljusare syn än alla andra förhörda."
             },
 
             new Suspect
@@ -210,14 +204,14 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
                 Age = "35 år",
                 Job = "Överklassdam",
                 LifeSituation =
-                    "Äldsta systern i familjen. Har aldrig gift sig och fungerar ofta som medlare mellan familjemedlemmarna.",
-                Role = "Äldre systern",
-                SuspectImg = "bigsister2.png",
+                    "Äldsta systern i familjen. Ogift och fungerar ofta som medlare mellan familjemedlemmarna.",
+                Role = "Offrets äldsta syster",
+                SuspectImg = "FamilyDinnerMurder-SuspectFourImg.png",
 
                 Statement =
-                    "Förhörsrapport:\n" +
+                    
 
-                    "\"Jag vill bara att det här skall vara över.\n" +
+                    "Jag vill bara att det här skall vara över.\n" +
 
                     "Charlotte kunde vara svår ibland men hon förtjänade inte detta.\n" +
 
@@ -225,13 +219,13 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                     "Men det var mer mors och fars fel än hennes.\n" +
 
-                    "Jag såg Helena lämna bordet under middagen. Hon sade att hon skulle hämta mer vin men hon verkade snarare upprörd.\n" +
+                    "Jag såg Helena lämna bordet under middagen. Hon sade att hon skulle hämta mer vin eller något av det slaget.\n" +
 
-                    "Helenas fästman Julian anlände dessutom sent till middagen.\n" +
+                    "Förstå mig rätt kommisarien, jag älskade min syster så som man skall älska en syster.\n" +
 
-                    "Ingen av mina systrar tycks ha varit särskilt lyckliga.\n" +
+                    "Men hon älskade dramatik. Det vardagliga gav henne tristess och hon var mycket ... hennes känslor var på utsidan.\n" +
 
-                    "Och folk frågar fortfarande varför jag valt att förbli ogift.\"",
+                    "Hon älskade Shakespeare... Det hade inte förvånat mig om hon iscensatt det hela själv.",
 
                 InInvestigatorsNotes =
                     "Margaret verkar nervös men hennes berättelse förblir konsekvent genom hela utredningen."

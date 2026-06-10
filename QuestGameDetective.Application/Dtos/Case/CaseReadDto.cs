@@ -6,6 +6,8 @@ public class CaseReadDto
     public Guid Id { get; set; }
 
     public string Title { get; set; } = "";
+
+    public string Level { get; set; } = "";
     public string ShortSummary { get; set; } = "";
     public string Victim { get; set; } = "";
     public string Place { get; set; } = "";

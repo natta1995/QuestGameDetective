@@ -12,34 +12,36 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
         {
             Id = CaseId,
 
+            Level = "Medel",
+
             Title = "Mordet i biblioteket på Kensington Row",
 
 
             ShortSummary =
-                "Den förmögne affärsmannen Lord Cedric Blackwood hittas död på golvet i sitt privata bibliotek en fredagskväll.",
+                "Den förmögne affärsmannen Lord Cedric Blackwood hittas död på golvet i sitt privata bibliotek.",
 
             Victim = "Sir Cedric Blackwood",
 
             VictimAge = "69 år",
 
-            VictimJob = "Affärsman - Delägare",
+            VictimJob = "Framgångsrik affärsman",
 
             VictimLifeSituation =
-                "Levde i stor villa tillsammans med tjänstefolk och sin brorson. Mycket förmögen. Ogift och utan barn. Enda kvarvarande familj är hans bror och brorsbarn.",
+                "Levde i stor herrgård tillsammans med tjänstefolk och sin brorson. Mycket förmögen. Ogift och utan barn. Enda kvarvarande familj är hans brorson.",
 
-            VictimImg = "victim.png",
+            VictimImg = "LibraryMurder-VictimImg.png",
 
-            CrimeSceneImg = "crimescene.png",
+            CrimeSceneImg = "LibraryMurder-CrimeSceneImg.png",
 
             CrimeSceneImgText =
                 "Brottsplatsfotografi – Biblioteket",
 
-            ClueImg = "housemap.png",
+            ClueImg = "LibraryMurder-ClueOneImg.png",
 
             ClueImgText =
                 "Planlösning över fastigheten",
 
-            SecondClueImg = "LibraryMurder-Letter.png",
+            SecondClueImg = "LibraryMurder-ClueTwoImg.png",
 
             SecondClueImgText =
                 "Självmordsbrevet som hittades på brottsplatsen",
@@ -47,16 +49,16 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
             CauseOfDeath =
                 "En skottskada mot sidan av huvudet. Offret avled omedelbart.",
 
-            Weapon = "Revolver som återfinns på brottsplatsen",
+            Weapon = "Revolver som återfinns på brottsplatsen intill offret",
 
             Place = "Brottet begicks i offrets egen bostad, närmare bestämt i biblioteket.",
 
             CrimeSceneDescription =
                 "Lord Cedric Blackwood påträffades död i sitt privata bibliotek av husets butler omkring halv nio på aftonen. Polisen anlände till herrgården kort därefter.\n" +
 
-                "Den avlidne låg livlös vid sitt skrivbord med en skottskada mot huvudet. Intill offrets högra hand återfanns en revolver, senare identifierad som tillhörande Lord Blackwood själv. (Se brottsplatsfotografi.)\n" +
+                "Den avlidne låg livlös vid sitt skrivbord med en skottskada mot huvudet. Intill offrets högra hand återfanns en revolver, senare identifierad som tillhörande Sir Blackwood själv.\n" +
 
-                "Vapnets hölster återfanns i den översta byrålådan i biblioteket, vilket antyder att revolvern nyligen tagits fram.\n" +
+                "Vapnets hölster återfanns i den översta skrivbordslådan i biblioteket, vilket antyder att revolvern nyligen tagits fram.\n" +
 
                 "Biblioteket uppvisade inga tydliga tecken på strid, inbrott eller annan våldsam oordning. Detsamma gällde övriga delar av bostaden.\n" +
 
@@ -65,9 +67,9 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
                 "Trots detta framstår flera detaljer på brottsplatsen som märkligt arrangerade, vilket väcker misstanke om att dödsfallet inte är fullt så enkelt som det först verkar.",
 
             SolutionText =
-                "Lord Cedric Blackwood mördades av sin brorson Edmund Blackwood, som under en längre tid dragit på sig betydande skulder och såg sin farbror som sin sista möjlighet till ekonomisk räddning.\n" +
+                "Sir Cedric Blackwood mördades av sin brorson Edmund Blackwood, som under en längre tid dragit på sig betydande skulder och såg sin farbror som sin sista möjlighet till ekonomisk räddning.\n" +
 
-                "Utredningen tog en avgörande vändning när det framkom att Lord Blackwood var vänsterhänt. På både skrivbordet och i övriga delar av biblioteket återfanns personliga föremål konsekvent placerade till vänster om honom.\n" +
+                "Utredningen tog en avgörande vändning när det framkom att Sir Blackwood var vänsterhänt. På både skrivbordet och i övriga delar av biblioteket återfanns personliga föremål konsekvent placerade till vänster om honom.\n" +
 
                 "Trots detta återfanns revolvern intill offrets högra hand, och skottskadan tydde på att vapnet avfyrats från höger sida.\n" +
 
@@ -79,15 +81,17 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
             SolutionClues =
 
-                "• På flera fotografier syns att Lord Blackwood konsekvent använde vänster hand vid skrivande och tedrickande.\n" +
+                "• På flera fotografier syns att Sir Blackwood konsekvent använde vänster hand vid skrivande och tedrickande.\n" +
 
                 "• På brottsplatsfotografiet återfanns revolvern placerad nära offrets högra hand trots att offret var vänsterhänt.\n" +
 
                 "• Självmordsbrevet uppvisar tydliga drag av att ha skrivits av en högerhänt person.\n" +
 
-                "• De övriga misstänkta hade känt Lord Blackwood i många år och var väl medvetna om hans vänsterhänthet.\n" +
+                "• De övriga misstänkta hade känt Sir Blackwood i många år och var väl medvetna om hans vänsterhänthet.\n" +
 
-                "• Edmund Blackwood hade endast vistats i huset under en kortare tid och saknade samma kännedom om offrets vanor.",
+                "• Edmund Blackwood hade endast vistats i huset under en kortare tid och saknade samma kännedom om offrets vanor. \n" +
+
+                "• Som ända levade släktning, ärvde Edmund Blackwood naturligt sin farbrors förmögenhet.", 
 
             KillerIndex = 1
         };
@@ -100,42 +104,36 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                 MurderCaseId = CaseId,
 
-                Name = "Mr. Hargreaves",
+                Name = "Mr. Harry Hargreaves",
 
                 Age = "52 år",
 
                 Job =
-                    "Arbetat som butler hela livet, de senaste 24 åren hos Lord Cedric Blackwood",
+                    "Arbetat som butler för Cedric Blackwood i över tjugio år.",
 
                 LifeSituation =
-                    "Aldrig gift, inga barn och bor i ett litet rum på nedervåningen. Enda familjen är en sjuk syster i Brighton.",
+                    "Aldrig gift, inga barn och bor i ett litet rum på nedre botten. Enda familjen är en sjuk syster i Brighton.",
 
                 Role = "Offrets butler",
 
-                SuspectImg = "butler.png",
+                SuspectImg = "LibraryMurder-SuspectOneImg.png",
 
                 Statement =
-                    "Förhörsrapport:\n" +
+     
 
-                    "\"Jag befann mig i mitt rum på nedre våningen större delen av aftonen, sir. På fredagar brukar jag erhålla några timmars ledighet.\n" +
+                    "Jag befann mig i mitt rum större delen av aftonen, sir. På fredagar brukar jag erhålla några timmars ledighet.\n" +
 
-                    "I vanliga fall hade jag tagit mig en promenad till den lokala puben, men sedan min syster insjuknade går större delen av min lön till hennes uppehälle.\n" +
+                    "I vanliga fall hade jag gått till den lokala puben, men sedan min syster insjuknade går större delen av min lön till hennes uppehälle.\n" +
 
-                    "Hon blev änka tidigare i år, och inte långt därefter stupade hennes ende son i kriget. Nu är hon så svag att hon knappt förmår lämna sin säng.\n" +
+                    "Kriget har tagit både hennes son och make och nu är hon mycket sjuk.\n" +
 
-                    "Jag hade önskat flytta ned till Brighton för att finna arbete där och ta hand om henne, men Lord Blackwood vägrar låta mig lämna min tjänst.\n" +
+                    "Jag hade önskat flytta ned till Brighton för att finna arbete där och ta hand om henne, men sir Blackwood vägrar låta mig lämna min tjänst.\n" +
 
                     "Utan ett ordentligt rekommendationsbrev från min arbetsgivare lär ingen vilja anställa mig.\n" +
 
-                    "Men kanske nu… efter alla dessa år i hans tjänst. Kanske kommer min lojalitet äntligen att betyda något.\n" +
+                    "Ja, det var jag som fann honom. Eftersom jag stannade inne, gick jag upp till biblioteket med en kopp te vid halv åtta.\n" +
 
-                    "Mörda honom? Nej, sir — absolut inte. Lord Blackwood må ha varit en egendomlig herre, men någon ond man var han inte.\n" +
-
-                    "Ja, det var jag som fann honom. Eftersom jag ändå stannade inne den kvällen gick jag upp till biblioteket med en kopp te vid halv åtta.\n" +
-
-                    "Och där låg han redan död.\n" +
-
-                    "Jag hörde inget skott under aftonen, men radion stod på större delen av eftermiddagen. Dessutom är huset mycket väl ljudisolerat.\"",
+                    "Och där låg han redan död. Jag har inte hört något skott, men radion stod på större delen av eftermiddagen. \n" ,
 
                 InInvestigatorsNotes =
                     "Mr. Hargreaves verkar skakad, men blir märkbart upprörd när samtalet kommer in på hans syster."
@@ -154,35 +152,33 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
                 Job = "Arbetslös",
 
                 LifeSituation =
-                    "Blev utslängd av sin far för tre veckor sedan. Hans farbror Lord Cedric Blackwood tog in honom i sitt hem och lät honom bo i gästrummet.",
+                    "Rest och ägnat sig åt små försök till företag som inte lyckats. Bott hos sir Blackwood i tre veckor.",
 
                 Role = "Offrets brorson",
 
-                SuspectImg = "nephew.png",
+                SuspectImg = "LibraryMurder-SuspectTwoImg.png", 
 
-                Statement =
-                    "Förhörsrapport:\n" +
+               
 
-                    "\"Jag tillbringade större delen av aftonen i mitt rum, där jag skrev brev och ordnade vissa personliga angelägenheter.\n" +
+               Statement =
 
-                    "Inte för att det egentligen angår er, sir, men jag har flera betydande affärer under uppsegling. Min far, liksom min farfar före honom, var båda framstående män inom affärsvärlden.\n" +
+                "Jag tillbringade större delen av aftonen ute i staden. Jag kom till London för att undersöka några affärsmöjligheter och träffade därför ett par bekanta.\n" +
 
-                    "Vem jag skrev till är av privat natur och har inget med denna utredning att göra.\n" +
+                "Farbror Cedric har varit vänlig nog att låta mig bo hos honom medan jag försöker etablera mig här.\n" +
 
-                    "Att jag skulle ha mördat min farbror är fullständigt befängt. Lord Cedric tog emot mig i sitt hem efter att relationen mellan min far och mig blivit... ansträngd.\n" +
+                "Det som hänt är så tragiskt. Vi stod kanske inte varandra särskilt nära, men jag hade hoppats få lära känna honom bättre.\n" +
 
-                    "Däremot kan jag inte förneka att både butlern och hushållerskan vid flera tillfällen låtit sin bitterhet över honom komma till uttryck när de trott sig vara ensamma.\n" +
+                "Farbror var trots allt en äldre man. Hans hälsa hade försämrats den senaste tiden och arbetet verkade vara det enda han levde för.\n" +
 
-                    "Vad jag själv tror? Självmord.\n" +
+                "Som jag förstått det hade han blivit alltmer tillbakadragen under de senaste månaderna.\n" +
 
-                    "Jag råkade överhöra några av polismännen tala om ett brev som påträffats i biblioteket. Ett självmordsbrev, om jag förstod saken rätt.\n" +
+                "Som sagt var jag inte hemma när det hände. Jag befann mig på andra sidan London tillsammans med några vänner.\n" +
 
-                    "Min farbror började bli en gammal man. Hälsan svek honom allt mer för varje månad som gick, och relationerna inom hushållet hade länge varit ansträngda.\n" +
+                "Personligen har jag svårt att tro att någon skulle vilja honom illa. Om ni frågar mig låter det hela mer som en tragisk olycka eller något han själv valt.",
 
-                    "Det är en tragisk historia, sir. Men jag fruktar att hans dalande liv till sist blev för mycket för farbror.\"",
 
                 InInvestigatorsNotes =
-                    "Edmund försöker framstå som lugn och hjälpsam men svarar undvikande på frågor om sin ekonomi och de brev han påstår sig ha skrivit."
+                    "Edmund framstå som lugn och hjälpsam men svarar undvikande på frågor om vad för affärsmöjligheter han ville undersöka."
             },
 
             new Suspect
@@ -196,38 +192,33 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
                 Age = "61 år",
 
                 Job =
-                    "Hushållerska, arbetat hela livet inom hushållstjänst och de senaste 15 åren hos Lord Cedric Blackwood",
+                    "Arbetat som hushållerska hos sir Cedric Blackwood i över femtion år.",
 
                 LifeSituation =
-                    "Änka, en vuxen dotter. Bosatt i en liten etta ett stenkast från huset.",
+                    "Änka, en vuxen dotter. Bosatt i en liten etta ett stenkast från brottsplatsen.",
 
                 Role = "Offrets hushållerska",
 
-                SuspectImg = "housekeeper.png",
+                SuspectImg = "LibraryMurder-SuspectThreeImg.png",
 
                 Statement =
-                    "Förhörsrapport:\n" +
 
-                    "\"Jag förstår fortfarande inte varför jag behövde föras hit till polisstationen. Folk kommer börja tala, det är jag övertygad om.\n" +
+                    "Jag förstår fortfarande inte varför jag behövde föras hit till polisstationen! Folk kommer börja tala, det är jag övertygad om.\n" +
 
                     "Ja, Sir Cedric kunde stundtals vara en besvärlig herre att arbeta för, men det betyder inte att jag önskade livet ur honom.\n" +
 
-                    "Jag var förargad över honom de senaste veckorna. Han klagade ständigt på min mat och påstod att den gjorde honom sjuk. Fullständigt trams, om ni frågar mig.\n" +
+                    "Självmord? hm... det vet jag inget om. Men det måste ha varit så. Ingen ville honom illa.\n" +
 
                     "Något skott hörde jag inte, nej. Men jag får medge att jag inte befann mig i huset under hela aftonen.\n" +
 
                     "Vid halv sju höll jag på att förbereda kvällsmaten när jag råkade välta en hel kanna lingondricka över mina kläder.\n" +
 
-                    "Så mellan halv sju och åtta befann jag mig hemma för att byta om. Något jag skäms en aning över att behöva erkänna.\n" +
+                    "Så mellan halv sju och åtta befann jag mig hemma för att byta om. Något jag skäms en aning över att behöva erkänna.\n" ,
 
-                    "Och om ni frågar mig har det inte varit annat än bekymmer sedan den där slyngeln Edward flyttade in.\n" +
-
-                    "Tidigare under dagen var även Sir Victor Hawthorne där, Lord Blackwoods affärspartner. När jag stod i trappan kunde jag inte undgå att höra hur de grälade i biblioteket.\n" +
-
-                    "Hade jag varit i er sits, sir, hade jag tagit mig ett ordentligt samtal med honom också.\"",
+               
 
                 InInvestigatorsNotes =
-                    "Hushållerskan verkar mest irriterad och arg, men samtidigt uppriktig."
+                    "Mrs Bloom verkar mest irriterad och arg över att ha behövt komma ner till stationen."
             },
 
             new Suspect
@@ -238,7 +229,7 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                 Name = "Sir Victor Hawthorne",
 
-                Age = "66 år",
+                Age = "61 år",
 
                 Job = "Framstående affärsman",
 
@@ -247,16 +238,13 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                 Role = "Offrets affärspartner",
 
-                SuspectImg = "workPartner.png",
+                SuspectImg = "LibraryMurder-Suspect-FourImg.png",
 
                 Statement =
-                    "Polisens anteckningar:\n" +
 
-                    "\"Ja, det stämmer, konstapeln. Jag besökte Cedric tidigare under dagen. Jag tittade förbi på väg hem från arbetet.\n" +
+                    "Ja, det stämmer, konstapeln. Jag besökte Cedric tidigare under kvällen. Jag tittade förbi på väg hem från arbetet.\n" +
 
-                    "Cedric brukade emellanåt arbeta hemifrån efter lunchtid, och först tänkte jag att den diskussion vi haft tidigare under dagen kunde vänta till efter helgen.\n" +
-
-                    "Men jag ändrade mig under hemvägen. Cedric ville att vi skulle erbjuda arbete åt hans förbaskade brorson, och det hade jag inga som helst intentioner att gå med på.\n" +
+                    "Ja, vi var i något av en konflikt. Cedric ville att vi skulle erbjuda arbete åt hans förbaskade brorson, och det hade jag inga som helst intentioner att gå med på.\n" +
 
                     "Inte nog med att jag tvivlar starkt på att unge Edward någonsin utfört en ärlig dags arbete i hela sitt liv — det hade dessutom skapat problem inom firman.\n" +
 
@@ -264,16 +252,10 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                     "Firman hade gått under innan året var slut, och det sade jag också till Cedric.\n" +
 
-                    "När allt väl lagts fram medgav han faktiskt att jag hade en poäng.\n" +
-
-                    "Självmord, säger ni? Nej... det har jag svårt att tro.\n" +
-
-                    "Cedric var sitt vanliga reserverade jag. Något trött kanske, men fullt samlad. Vi skakade hand, sade att vi skulle ses igen på måndag, och därefter gick jag hem.\n" +
-
-                    "Redan före klockan sex var jag tillbaka i mitt eget hus.\"",
+                    "Det var något som tyngde honom, men han insåg att jag hade rätt innan jag gick.",
 
                 InInvestigatorsNotes =
-                    "Affärspartnern framstår som samlad och vältalig, men samtidigt märkbart skakad över sin gamle väns bortgång."
+                    "Affärspartnern framstår som samlad men mycket upprörd över sin kambrats plötsliga död."
             }
         };
     }
