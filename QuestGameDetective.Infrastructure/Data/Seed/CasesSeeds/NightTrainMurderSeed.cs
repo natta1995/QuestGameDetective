@@ -13,8 +13,10 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
             Title = "Mysteriet på nattåget till Edinburgh",
 
+            Level = "Lätt",
+
             ShortSummary =
-                "En man återfinns död i en låst förstaklasskupé under nattresan mellan London och Edinburgh.",
+                "En man återfinns död i en tågkupé under nattresan mellan London och Edinburgh.",
 
             Victim = "Arthur Miller",
 
@@ -25,42 +27,42 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
             VictimLifeSituation =
                 "Levde ensam i en mindre enrummare utanför London. Hade få nära relationer och mycket begränsad ekonomi.",
 
-            VictimImg = "victim_train.png",
+            VictimImg = "NightTrainMurder-VictimImg.png",
 
-            CrimeSceneImg = "traincrime.png",
+            CrimeSceneImg = "NightTrainMurder-CrimeScenImg.png",
 
             CrimeSceneImgText =
                 "Brottsplatsfotografi – Förstaklasskupén",
 
-            ClueImg = "trainbag.png",
+            ClueImg = "NightTrainMurder-ClueOneImg.png",
 
             ClueImgText =
                 "Innehållet i offrets väska",
 
-            SecondClueImg = "doctorLetter.png",
+            SecondClueImg = "NightTrainMurder-ClueTwoImg.png",
 
             SecondClueImgText =
                 "Medicinsk handling hittas på offrets köksbord",
 
             Place =
-                "Brottet ägde rum ombord på nattåget mellan London och Edinburgh, i en låst förstaklasskupé.",
+                "Brottet ägde rum i förstaklasskupé på ett rörandes nattåg.",
 
             CauseOfDeath =
-                "Andningsstillestånd orsakat av en kraftig överdos av morfinbaserat smärtstillande medel.",
+                "Andningsstillestånd orsakat av en kraftig överdos av morfinbaserat medel.",
 
             Weapon =
-                "Medicinsk injektionsspruta återfunnen under offrets säte.",
+                "Injektionsspruta återfunnen på golvet i kupen (se brottsplatsbild).",
 
             CrimeSceneDescription =
                 "Arthur Miller påträffades död strax före gryningen av konduktören under nattågets färd mot Edinburgh.\n" +
 
                 "Kupédörren hade varit låst från insidan större delen av natten och inga vittnen hade sett någon lämna eller beträda kupén efter att tåget lämnat London.\n" +
 
-                "Endast tre andra personer befann sig i förstaklasskupén under resan: Lady Eleanor Whitmore, hennes tjänsteflicka Clara Bennett samt den pensionerade handelsmannen Harold Finch.\n" +
+                "Endast tre andra personer befann sig i förstaklasskupén under resan.\n" +
 
                 "Offret satt tillbakalutad i sin sittplats och såg vid första anblick ut att ha somnat. Först när konduktören försökte väcka mannen upptäcktes att han var avliden.\n" +
 
-                "En mindre injektionsspruta återfanns senare under offrets säte. På offrets högra arm kunde dessutom ett mindre stickmärke observeras.\n" +
+                "En mindre injektionsspruta återfanns i samband med detta på golvet. På offrets högra arm kunde dessutom ett mindre stickmärke observeras.\n" +
 
                 "Trots den ovanliga situationen återfanns inga tydliga tecken på kamp eller våld inne i kupén.\n" +
 
@@ -104,7 +106,7 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                 MurderCaseId = CaseId,
 
-                Name = "Lady Eleanor Whitmore",
+                Name = "Lady Eleanor Winchester",
 
                 Age = "58 år",
 
@@ -115,23 +117,24 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                 Role = "Passagerare i kupén",
 
-                SuspectImg = "trainlady.png",
+                SuspectImg = "NightTrainMurder-SuspectOneImg.png",
 
                 Statement =
-                    "Förhörsrapport:\n" +
+      
 
-                    "\"Jag reste till Edinburgh för att besöka min syster. Hennes makes bortgång tidigare under året har tagit mycket hårt på henne.\n" +
+                    "Jag reste till Edinburgh med min jungfru för att besöka min syster. En resa jag gör några gånger om året.\n" +
+                    "Den döde mannen? Jag har aldrig sätt honom innan. Men det må jag säga, när man köper en förstaklasskupe och får sitta med en alkoliserad slusk! \n" +
+                    "Jag har då aldrig varit med om maken! \n" +
 
-                    "Sova sittandes på ett tåg? Nej, konstapeln. Sådant må andra människor ägna sig åt. Jag vilade möjligen ögonen en stund.\n" +
+                    "Jag sittades och sova? Nej, konstapeln. Sådant må andra människor ägna sig åt. Jag vilade möjligen ögonen en stund.\n" +
+                "Dessutom har jag mycket ont i min rygg och att sitta länge gör det mycket värre.",
 
-                    "Den döde mannen hade jag aldrig tidigare sett.\n" +
 
-                    "Jag måste dock medge att jag fann det märkligt att en så enkelt klädd person reste i förstaklass.\n" +
 
-                    "När jag var ung hade människor en betydligt bättre förståelse för sin plats i samhället.\"",
+         
 
                 InInvestigatorsNotes =
-                    "Lady Eleanor uppträder kyligt och kontrollerat men verkar genuint obekväm av hela situationen."
+                    "Lady Eleanor uppträder kyligt och tycks bli mycket arg över att bara tänka på offret."
             },
 
             new Suspect
@@ -144,30 +147,30 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                 Age = "21 år",
 
-                Job = "Tjänsteflicka",
+                Job = "Jungfru till lady Elenore",
 
                 LifeSituation =
                     "Arbetar sedan ett år tillbaka åt Lady Eleanor Whitmore. Kommer ursprungligen från Brighton.",
 
-                Role = "Lady Eleanors tjänsteflicka",
+                Role = "Passagerare i kupén",
 
-                SuspectImg = "trainmaid.png",
+                SuspectImg = "NightTrainMurder-SuspectTwoImg.png",
 
                 Statement =
-                    "Förhörsrapport:\n" +
+          
 
-                    "\"Jag har arbetat hos Lady Eleanor i ungefär ett år nu.\n" +
+                    "Nej jag har aldrig sett mannen förut. Inte vad jag minst i alla fall. Han luktade väldigt starkt redan när vi klev in i kupen\n" +
 
-                    "Innan dess tjänade jag hos en familj i Brighton.\n" +
+                    "Jag talade aldrig med honom, jag hörd Lady Elenore säga något bryskt men hörde inte vad.\n" +
 
-                    "Jag talade aldrig med den döde mannen. Han läste mest under resan och verkade hålla sig för sig själv.\n" +
+                    "Han var full men verkade mycket trött och stälde inte till bekymer.\n" +
 
-                    "Lady Eleanor sade åt mig att försöka sova eftersom vi hade en lång resa framför oss.\n" +
+                    "Lady Eleanor sade åt mig att försöka sova eftersom vi hade en lång resa framför oss. Men jag tror hon somnade förre mig.\n" +
 
-                    "Jag tror faktiskt att hennes nåd somnade före mig. Hon snarkar lite ibland, förstår ni.\"",
+                    "Jag gav henne en tablett emot ryggen, och det brukar få henne att dosa av. Vad? Morfin tror jag det heter.",
 
                 InInvestigatorsNotes =
-                    "Clara verkar nervös men hennes berättelse förblir konsekvent under förhöret."
+                    "Clara verkar nervös och aningen blyg, men svarar villigt på alla frågor."
             },
 
             new Suspect
@@ -187,12 +190,12 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                 Role = "Passagerare i kupén",
 
-                SuspectImg = "oldman.png",
+                SuspectImg = "NightTrainMurder-SuspectThreeImg.png",
 
                 Statement =
-                    "Förhörsrapport:\n" +
+             
 
-                    "\"Va? Ni får tala högre, konstapeln. Hörseln är inte vad den en gång var.\n" +
+                    "Va? Ni får tala högre, konstapeln. Hörseln är inte vad den en gång var.\n" +
 
                     "Jag sov större delen av resan, precis som jag alltid gör på tåg.\n" +
 
@@ -202,7 +205,7 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
                     "I London besökte jag en gammal vän från ungdomens dagar. Vi gick i skolan tillsammans.\n" +
 
-                    "Nej, jag kände inte den döde mannen och knappt någon av de andra passagerarna heller.\"",
+                    "Nej, jag kände inte den döde mannen och inte någon av de båda kvinnorna heller.\"",
 
                 InInvestigatorsNotes =
                     "Harold Finch framstår som ovanligt lugn men hans berättelse innehåller inga tydliga motsägelser."
@@ -216,7 +219,7 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
         Name = "Dr. Charles Mortimer",
 
-        Age = "31 år",
+        Age = "34 år",
 
         Job = "Läkare",
 
@@ -225,12 +228,12 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
         Role = "Offrets läkare",
 
-        SuspectImg = "doctor.png",
+        SuspectImg = "NightTrainMurder-SuspectFourImg.png",
 
         Statement =
-            "Förhörsrapport:\n" +
+           
 
-            "\"Ja, det stämmer, konstapeln. Jag var Arthur Millers läkare, även om jag inte behandlat honom särskilt länge.\n" +
+            "Ja, det stämmer, konstapeln. Jag var Arthur Millers läkare, även om jag inte behandlat honom särskilt länge.\n" +
 
             "Mr Miller sökte först vård för återkommande buksmärtor. Efter mina inledande undersökningar remitterade jag honom vidare till en specialistklinik i London.\n" +
 
@@ -242,9 +245,7 @@ namespace QuestGameDetective.Infrastructure.Data.Seed.CaseSeeds
 
             "Men jag försäkrar er, konstapeln, att all medicinering skedde helt enligt medicinska rekommendationer för patienter i hans tillstånd.\n" +
 
-            "Det är en fruktansvärd tragedi alltihop.\n" +
-
-            "Mr Miller verkade visserligen nedstämd vid vårt senaste möte, men jag hade aldrig kunnat föreställa mig något sådant här.\"",
+            "Det är en fruktansvärd tragedi alltihop.\n",
 
         InInvestigatorsNotes =
             "Dr. Charles Mortimer framstår som uppriktigt förfärad över vad som inträffat. Under förhöret uppträder han nervöst men samarbetsvilligt och inga tydliga motsägelser framkommer."

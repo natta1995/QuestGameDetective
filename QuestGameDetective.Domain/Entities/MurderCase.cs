@@ -8,6 +8,8 @@ namespace QuestGameDetective.Domain.Entities
         public Guid Id { get; set; }
 
         public string Title { get; set; } = "";
+
+        public string Level { get; set; } = "";
         public string ShortSummary { get; set; } = "";
         public string Victim { get; set; } = "";
         public string VictimAge { get; set; } = "";
